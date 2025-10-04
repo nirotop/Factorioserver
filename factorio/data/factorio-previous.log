@@ -1,0 +1,69 @@
+   0.000 2025-10-03 07:58:51; Factorio 2.0.66 (build 83840, linux64, headless, space-age)
+   0.000 Operating system: Linux
+   0.000 Program arguments: "/opt/factorio/bin/x64/factorio" "--port" "34197" "--server-settings" "/factorio/config/server-settings.json" "--server-banlist" "/factorio/config/server-banlist.json" "--rcon-port" "27015" "--server-whitelist" "/factorio/config/server-whitelist.json" "--use-server-whitelist" "--server-adminlist" "/factorio/config/server-adminlist.json" "--rcon-password" <private> "--server-id" "/factorio/config/server-id.json" "--mod-directory" "/factorio/mods" "--start-server-load-latest" 
+   0.000 Config path: /opt/factorio/config/config.ini
+   0.000 Read data path: /opt/factorio/data
+   0.000 Write data path: /factorio [42765/60383MB]
+   0.000 Binaries path: /opt/factorio/bin
+   0.023 System info: [CPU: Intel(R) Xeon(R) CPU E5-2698 v4 @ 2.20GHz, 2 cores, RAM: 3916 MB]
+   0.023 Environment: DISPLAY=<unset> WAYLAND_DISPLAY=<unset> DESKTOP_SESSION=<unset> XDG_SESSION_DESKTOP=<unset> XDG_CURRENT_DESKTOP=<unset> SDL_VIDEODRIVER=<unset> __GL_FSAA_MODE=<unset> __GL_LOG_MAX_ANISO=<unset> __GL_SYNC_TO_VBLANK=<unset> __GL_SORT_FBCONFIGS=<unset> __GL_YIELD=<unset>
+   0.025 Running in headless mode
+   0.025 Audio is disabled
+   0.028 Info ModManager.cpp:444: FeatureFlag expansion-shaders = true
+   0.028 Info ModManager.cpp:444: FeatureFlag freezing = true
+   0.028 Info ModManager.cpp:444: FeatureFlag quality = true
+   0.029 Info ModManager.cpp:444: FeatureFlag rail-bridges = true
+   0.029 Info ModManager.cpp:444: FeatureFlag segmented-units = true
+   0.029 Info ModManager.cpp:444: FeatureFlag space-travel = true
+   0.029 Info ModManager.cpp:444: FeatureFlag spoiling = true
+   0.037 Loading mod core 0.0.0 (data.lua)
+   0.081 Loading mod base 2.0.66 (data.lua)
+   0.588 Loading mod elevated-rails 2.0.66 (data.lua)
+   0.663 Loading mod quality 2.0.66 (data.lua)
+   0.726 Loading mod space-age 2.0.66 (data.lua)
+   1.326 Loading mod base 2.0.66 (data-updates.lua)
+   1.390 Loading mod quality 2.0.66 (data-updates.lua)
+   1.480 Loading mod space-age 2.0.66 (data-updates.lua)
+   1.786 Checksum for core: 2271245941
+   1.786 Checksum of base: 1151377329
+   1.786 Checksum of elevated-rails: 2230435255
+   1.786 Checksum of quality: 1979782460
+   1.786 Checksum of space-age: 3941455082
+   2.905 Prototype list checksum: 790204923
+   3.064 Info PlayerData.cpp:64: Local player-data.json available, timestamp 1759467495
+   3.064 Info PlayerData.cpp:71: Cloud player-data.json unavailable
+   3.068 Factorio initialised
+   3.069 Info ServerSynchronizer.cpp:22: nextHeartbeatSequenceNumber(0) initialized Synchronizer nextTickClosureTick(0).
+   3.069 Info ServerMultiplayerManager.cpp:808: updateTick(18446744073709551615) changing state from(Ready) to(PreparedToHostGame)
+   3.069 Info ServerMultiplayerManager.cpp:808: updateTick(18446744073709551615) changing state from(PreparedToHostGame) to(CreatingGame)
+   3.070 Loading map /factorio/saves/_autosave4.zip: 15362463 bytes.
+   3.147 Loading level.dat: 36878819 bytes.
+   3.151 Info Scenario.cpp:153: Map version 2.0.66-1
+   5.644 Blueprint storage "blueprint-storage-2.dat" was not found, trying to load previous version storage "blueprint-storage.dat"
+   5.645 Loading script.dat: 1222 bytes.
+   5.652 Checksum for script __level__/control.lua: 2722821277
+   5.774 Info UDPSocket.cpp:37: Opening socket at (IP ADDR:({0.0.0.0:34197}))
+   5.775 Hosting game at IP ADDR:({0.0.0.0:34197})
+   5.775 Info ServerMultiplayerManager.cpp:808: updateTick(17861502) changing state from(CreatingGame) to(InGame)
+   5.775 Info UDPSocket.cpp:49: Opening socket for broadcast
+   5.776 Info RemoteCommandProcessor.cpp:126: Starting RCON interface at IP ADDR:({0.0.0.0:27015})
+   5.776 Error InterruptibleStdioStream.cpp:55: Got EOF on stdin; closing
+ 174.493 ConnectionRequestReplyConfirm (type(ConnectionRequestReplyConfirm) ) from(IP ADDR:({176.107.212.65:58159}))
+ 174.493 Info ServerRouter.cpp:465: Replying to connectionRequest for address(IP ADDR:({176.107.212.65:58159})).
+ 174.493 Info ServerSynchronizer.cpp:594: nextHeartbeatSequenceNumber(10122) adding peer(1)
+ 174.516 Info ServerMultiplayerManager.cpp:808: updateTick(17861502) changing state from(InGame) to(InGameSavingMap)
+ 174.593 Info ServerMultiplayerManager.cpp:978: updateTick(17861502) received stateChanged peerID(1) oldState(Ready) newState(ConnectedWaitingForMap)
+ 176.329 Info ServerMultiplayerManager.cpp:1039: UpdateTick(17861502) Serving map(/factorio/temp/mp-save-0.zip) for peer(1) size(15362283) auxiliary(168) crc(814565730)
+ 176.329 Info ServerMultiplayerManager.cpp:808: updateTick(17861502) changing state from(InGameSavingMap) to(InGame)
+ 176.460 Info ServerMultiplayerManager.cpp:978: updateTick(17861502) received stateChanged peerID(1) oldState(ConnectedWaitingForMap) newState(ConnectedDownloadingMap)
+ 235.443 Info ServerMultiplayerManager.cpp:978: updateTick(17861502) received stateChanged peerID(1) oldState(ConnectedDownloadingMap) newState(ConnectedLoadingMap)
+ 236.476 Info ServerMultiplayerManager.cpp:978: updateTick(17861502) received stateChanged peerID(1) oldState(ConnectedLoadingMap) newState(TryingToCatchUp)
+ 236.476 Info ServerMultiplayerManager.cpp:978: updateTick(17861502) received stateChanged peerID(1) oldState(TryingToCatchUp) newState(WaitingForCommandToStartSendingTickClosures)
+ 236.494 Info GameActionHandler.cpp:4560: UpdateTick (17861502) processed PlayerJoinGame peerID(1) playerIndex(2) mode(connect) 
+ 236.593 Info ServerMultiplayerManager.cpp:978: updateTick(17861508) received stateChanged peerID(1) oldState(WaitingForCommandToStartSendingTickClosures) newState(InGame)
+ 356.226 Info ServerMultiplayerManager.cpp:1086: Disconnect notification for peer (1)
+ 356.226 Info ServerMultiplayerManager.cpp:978: updateTick(17868686) received stateChanged peerID(1) oldState(InGame) newState(DisconnectScheduled)
+ 356.227 Info ServerSynchronizer.cpp:613: nextHeartbeatSequenceNumber(21026) removing peer(1).
+ 357.226 Info ServerMultiplayerManager.cpp:1231: Auto saving map as /factorio/saves/_autosave4.zip
+ 357.243 Info AppManager.cpp:415: Saving game as /factorio/saves/_autosave4.zip
+ 358.993 Info AppManagerStates.cpp:2110: Saving finished

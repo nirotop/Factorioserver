@@ -1,0 +1,136 @@
+   0.001 2025-10-03 11:13:04; Factorio 2.0.66 (build 83840, linux64, headless, space-age)
+   0.001 Operating system: Linux
+   0.001 Program arguments: "/opt/factorio/bin/x64/factorio" "--port" "34197" "--server-settings" "/factorio/config/server-settings.json" "--server-banlist" "/factorio/config/server-banlist.json" "--rcon-port" "27015" "--server-whitelist" "/factorio/config/server-whitelist.json" "--use-server-whitelist" "--server-adminlist" "/factorio/config/server-adminlist.json" "--rcon-password" <private> "--server-id" "/factorio/config/server-id.json" "--mod-directory" "/factorio/mods" "--start-server-load-latest" 
+   0.002 Config path: /opt/factorio/config/config.ini
+   0.002 Read data path: /opt/factorio/data
+   0.002 Write data path: /factorio [41316/60383MB]
+   0.002 Binaries path: /opt/factorio/bin
+   0.033 System info: [CPU: Intel(R) Xeon(R) CPU E5-2698 v4 @ 2.20GHz, 2 cores, RAM: 3915 MB]
+   0.035 Environment: DISPLAY=<unset> WAYLAND_DISPLAY=<unset> DESKTOP_SESSION=<unset> XDG_SESSION_DESKTOP=<unset> XDG_CURRENT_DESKTOP=<unset> SDL_VIDEODRIVER=<unset> __GL_FSAA_MODE=<unset> __GL_LOG_MAX_ANISO=<unset> __GL_SYNC_TO_VBLANK=<unset> __GL_SORT_FBCONFIGS=<unset> __GL_YIELD=<unset>
+   0.042 Running in headless mode
+   0.042 Audio is disabled
+   0.085 Info ModManager.cpp:444: FeatureFlag expansion-shaders = true
+   0.085 Info ModManager.cpp:444: FeatureFlag freezing = true
+   0.085 Info ModManager.cpp:444: FeatureFlag quality = true
+   0.085 Info ModManager.cpp:444: FeatureFlag rail-bridges = true
+   0.085 Info ModManager.cpp:444: FeatureFlag segmented-units = true
+   0.085 Info ModManager.cpp:444: FeatureFlag space-travel = true
+   0.085 Info ModManager.cpp:444: FeatureFlag spoiling = true
+   0.116 Loading mod core 0.0.0 (data.lua)
+   0.197 Loading mod base 2.0.66 (data.lua)
+   1.083 Loading mod elevated-rails 2.0.66 (data.lua)
+   1.243 Loading mod quality 2.0.66 (data.lua)
+   1.419 Loading mod space-age 2.0.66 (data.lua)
+   3.882 Loading mod base 2.0.66 (data-updates.lua)
+   4.012 Loading mod quality 2.0.66 (data-updates.lua)
+   4.107 Loading mod space-age 2.0.66 (data-updates.lua)
+   4.557 Checksum for core: 2271245941
+   4.559 Checksum of base: 1151377329
+   4.559 Checksum of elevated-rails: 2230435255
+   4.559 Checksum of quality: 1979782460
+   4.559 Checksum of space-age: 3941455082
+   6.386 Prototype list checksum: 790204923
+   6.571 Info PlayerData.cpp:64: Local player-data.json available, timestamp 1759467889
+   6.571 Info PlayerData.cpp:71: Cloud player-data.json unavailable
+   6.601 Factorio initialised
+   6.603 Info ServerSynchronizer.cpp:22: nextHeartbeatSequenceNumber(0) initialized Synchronizer nextTickClosureTick(0).
+   6.604 Info ServerMultiplayerManager.cpp:808: updateTick(18446744073709551615) changing state from(Ready) to(PreparedToHostGame)
+   6.604 Info ServerMultiplayerManager.cpp:808: updateTick(18446744073709551615) changing state from(PreparedToHostGame) to(CreatingGame)
+   6.616 Loading map /factorio/saves/_autosave4.zip: 15332898 bytes.
+   6.740 Loading level.dat: 36797321 bytes.
+   6.741 Info Scenario.cpp:153: Map version 2.0.66-1
+  11.547 Blueprint storage "blueprint-storage-2.dat" was not found, trying to load previous version storage "blueprint-storage.dat"
+  11.548 Loading script.dat: 1222 bytes.
+  11.577 Checksum for script __level__/control.lua: 2722821277
+  11.817 Info UDPSocket.cpp:37: Opening socket at (IP ADDR:({0.0.0.0:34197}))
+  11.818 Hosting game at IP ADDR:({0.0.0.0:34197})
+  11.818 Info ServerMultiplayerManager.cpp:808: updateTick(17868687) changing state from(CreatingGame) to(InGame)
+  11.818 Info UDPSocket.cpp:49: Opening socket for broadcast
+  11.818 Error InterruptibleStdioStream.cpp:55: Got EOF on stdin; closing
+  11.820 Info RemoteCommandProcessor.cpp:126: Starting RCON interface at IP ADDR:({0.0.0.0:27015})
+7244.207 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.115:58345})
+7271.226 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.133:50999})
+7289.245 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.129:38113})
+7295.265 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.129:53367})
+7310.281 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.112:59593})
+7328.299 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.132:57843})
+7346.318 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.131:36525})
+7367.336 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.128:50207})
+7385.354 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.133:42779})
+7404.375 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.130:55495})
+7422.393 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.124:41371})
+7440.412 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.116:44465})
+7446.430 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.116:47617})
+7461.452 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.145:40759})
+7479.474 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.129:40537})
+7497.517 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.122:42147})
+7515.517 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.117:36667})
+7533.535 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.118:60221})
+7551.553 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.135:59101})
+7572.572 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.145:32851})
+7590.590 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.116:58629})
+7625.611 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.121:40063})
+7643.629 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.124:41229})
+7661.655 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.120:54501})
+7679.665 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.116:40229})
+7697.697 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.140:44355})
+7700.709 Error RemoteCommandProcessor.cpp:356: Couldn't parse RCON data: Maximum payload size exceeded
+7715.709 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.131:51353})
+7733.736 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.111:52783})
+7739.754 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({87.236.176.111:45177})
+7754.775 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.112:52373})
+7772.792 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.125:36271})
+7790.823 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.111:56201})
+7808.832 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({185.247.137.112:39987})
+19466.799 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({198.235.24.226:62478})
+19467.426 Error RemoteCommandProcessor.cpp:316: RCON connection read failed: Can't read socket: Connection reset by peer
+20462.171 ConnectionRequestReplyConfirm (type(ConnectionRequestReplyConfirm) ) from(IP ADDR:({212.192.212.47:39033}))
+20462.180 Info ServerRouter.cpp:465: Replying to connectionRequest for address(IP ADDR:({212.192.212.47:39033})).
+20462.187 Info ServerSynchronizer.cpp:594: nextHeartbeatSequenceNumber(1227004) adding peer(1)
+20462.537 Info ServerMultiplayerManager.cpp:808: updateTick(17868687) changing state from(InGame) to(InGameSavingMap)
+20462.557 Info ServerMultiplayerManager.cpp:978: updateTick(17868687) received stateChanged peerID(1) oldState(Ready) newState(ConnectedWaitingForMap)
+20464.652 Info ServerMultiplayerManager.cpp:1039: UpdateTick(17868687) Serving map(/factorio/temp/mp-save-0.zip) for peer(1) size(15332718) auxiliary(168) crc(3938322762)
+20464.655 Info ServerMultiplayerManager.cpp:808: updateTick(17868687) changing state from(InGameSavingMap) to(InGame)
+20464.788 Info ServerMultiplayerManager.cpp:978: updateTick(17868687) received stateChanged peerID(1) oldState(ConnectedWaitingForMap) newState(ConnectedDownloadingMap)
+20526.738 Info ServerMultiplayerManager.cpp:978: updateTick(17868687) received stateChanged peerID(1) oldState(ConnectedDownloadingMap) newState(ConnectedLoadingMap)
+20527.755 Info ServerMultiplayerManager.cpp:978: updateTick(17868687) received stateChanged peerID(1) oldState(ConnectedLoadingMap) newState(TryingToCatchUp)
+20527.756 Info ServerMultiplayerManager.cpp:978: updateTick(17868687) received stateChanged peerID(1) oldState(TryingToCatchUp) newState(WaitingForCommandToStartSendingTickClosures)
+20527.783 Info GameActionHandler.cpp:4560: UpdateTick (17868687) processed PlayerJoinGame peerID(1) playerIndex(2) mode(connect) 
+20527.873 Info ServerMultiplayerManager.cpp:978: updateTick(17868689) received stateChanged peerID(1) oldState(WaitingForCommandToStartSendingTickClosures) newState(InGame)
+20531.688 Info ServerMultiplayerManager.cpp:1086: Disconnect notification for peer (1)
+20531.688 Info ServerMultiplayerManager.cpp:978: updateTick(17868922) received stateChanged peerID(1) oldState(InGame) newState(DisconnectScheduled)
+20531.690 Info ServerSynchronizer.cpp:613: nextHeartbeatSequenceNumber(1231153) removing peer(1).
+20532.690 Info ServerMultiplayerManager.cpp:1231: Auto saving map as /factorio/saves/_autosave4.zip
+20532.705 Info AppManager.cpp:415: Saving game as /factorio/saves/_autosave4.zip
+20534.722 Info AppManagerStates.cpp:2110: Saving finished
+27486.951 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({176.65.149.193:54668})
+29935.113 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({176.65.149.193:50592})
+62202.139 ConnectionRequestReplyConfirm (type(ConnectionRequestReplyConfirm) ) from(IP ADDR:({185.209.56.160:40049}))
+62202.139 Info ServerRouter.cpp:465: Replying to connectionRequest for address(IP ADDR:({185.209.56.160:40049})).
+62202.140 Info ServerSynchronizer.cpp:594: nextHeartbeatSequenceNumber(3731354) adding peer(2)
+62202.159 Info ServerMultiplayerManager.cpp:808: updateTick(17868923) changing state from(InGame) to(InGameSavingMap)
+62202.220 Info ServerMultiplayerManager.cpp:978: updateTick(17868923) received stateChanged peerID(2) oldState(Ready) newState(ConnectedWaitingForMap)
+62204.192 Info ServerMultiplayerManager.cpp:1039: UpdateTick(17868923) Serving map(/factorio/temp/mp-save-1.zip) for peer(2) size(15334055) auxiliary(168) crc(3996637328)
+62204.193 Info ServerMultiplayerManager.cpp:808: updateTick(17868923) changing state from(InGameSavingMap) to(InGame)
+62204.320 Info ServerMultiplayerManager.cpp:978: updateTick(17868923) received stateChanged peerID(2) oldState(ConnectedWaitingForMap) newState(ConnectedDownloadingMap)
+62258.887 Info ServerMultiplayerManager.cpp:978: updateTick(17868923) received stateChanged peerID(2) oldState(ConnectedDownloadingMap) newState(ConnectedLoadingMap)
+62259.986 Info ServerMultiplayerManager.cpp:978: updateTick(17868923) received stateChanged peerID(2) oldState(ConnectedLoadingMap) newState(TryingToCatchUp)
+62259.987 Info ServerMultiplayerManager.cpp:978: updateTick(17868923) received stateChanged peerID(2) oldState(TryingToCatchUp) newState(WaitingForCommandToStartSendingTickClosures)
+62260.037 Info GameActionHandler.cpp:4560: UpdateTick (17868923) processed PlayerJoinGame peerID(2) playerIndex(1) mode(connect) 
+62260.370 Info ServerMultiplayerManager.cpp:978: updateTick(17868945) received stateChanged peerID(2) oldState(WaitingForCommandToStartSendingTickClosures) newState(InGame)
+62644.688 Info AppManager.cpp:323: Saving to _autosave2 (blocking).
+62646.606 Info AppManagerStates.cpp:2110: Saving finished
+63246.653 Info AppManager.cpp:323: Saving to _autosave3 (blocking).
+63248.493 Info AppManagerStates.cpp:2110: Saving finished
+63848.486 Info AppManager.cpp:323: Saving to _autosave4 (blocking).
+63850.373 Info AppManagerStates.cpp:2110: Saving finished
+64450.370 Info AppManager.cpp:323: Saving to _autosave5 (blocking).
+64452.321 Info AppManagerStates.cpp:2110: Saving finished
+64615.936 Info ServerMultiplayerManager.cpp:1086: Disconnect notification for peer (2)
+64615.937 Info ServerMultiplayerManager.cpp:978: updateTick(18009818) received stateChanged peerID(2) oldState(InGame) newState(DisconnectScheduled)
+64615.939 Info ServerSynchronizer.cpp:613: nextHeartbeatSequenceNumber(3876140) removing peer(2).
+64616.936 Info ServerMultiplayerManager.cpp:1231: Auto saving map as /factorio/saves/_autosave4.zip
+64616.960 Info AppManager.cpp:415: Saving game as /factorio/saves/_autosave4.zip
+64619.137 Info AppManagerStates.cpp:2110: Saving finished
+66427.924 Info RemoteCommandProcessor.cpp:245: New RCON connection from IP ADDR:({198.235.24.58:61138})
+66429.775 Error RemoteCommandProcessor.cpp:316: RCON connection read failed: Can't read socket: Connection reset by peer
